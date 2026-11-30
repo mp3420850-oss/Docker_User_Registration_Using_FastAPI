@@ -49,3 +49,4 @@ Tests use an isolated in-memory SQLite database. To run them locally, install Py
 
 ## Security note
 This is an educational CRUD example, not a production-ready identity service. Add authentication/authorization, TLS, rate limiting, secret management, backups, audit logging and security review before production use. Do not expose user listing/update/delete endpoints to the public without access controls.
+
